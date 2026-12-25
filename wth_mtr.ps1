@@ -10,7 +10,7 @@ $OutputEncoding = [System.Text.Encoding]::UTF8
 
 # 2. Settings and parameters
 $Target = "s1.scpsl.ru"
-$TargetPort = 7780
+$TargetPort = 7791
 $MtrCycles = 20
 $Timestamp = Get-Date -f 'yyyy-MM-dd_HH-mm-ss'
 $DesktopPath = Join-Path ([Environment]::GetFolderPath("Desktop")) "WTH_Report_$Timestamp.txt"
